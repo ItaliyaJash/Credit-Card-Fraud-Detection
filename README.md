@@ -407,4 +407,11 @@ Potential next steps:
 
 [GitHub — ItaliyaJash](https://github.com/ItaliyaJash)
 
-No project license is asserted here; add a LICENSE file if you choose to grant reuse permissions. Dataset and third-party libraries retain their respective terms.
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
+Copyright (c) 2026 Jash Italiya.
+
+The dataset and third-party libraries retain their respective licenses and terms.
+
