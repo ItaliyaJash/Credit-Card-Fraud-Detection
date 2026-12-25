@@ -1,0 +1,38 @@
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.tmp/
+.pytest_cache/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+kaggle.json
+
+# IDE
+.vscode/
+.idea/
+
+# Large datasets
+data/raw/
+data/processed/
+data/*.csv
+
+# Notebook cache
+.ipynb_checkpoints/
+
+# Ignore experimental models
+models/*
+!models/selected_model.joblib
+!models/selected_model_config.json
+
+# Generated predictions
+reports/predictions.csv
+
+# Other
+*.log
+*.zip
